@@ -46,7 +46,7 @@
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261114-sibling2">
+  <link rel="stylesheet" href="styles.css?v=20261114-both">
   <link rel="canonical" href="https://bubbletranslate.app/pricing">
   <link rel="alternate" hreflang="en" href="https://bubbletranslate.app/pricing">
   <link rel="alternate" hreflang="tr" href="https://bubbletranslate.app/tr/pricing">
@@ -145,6 +145,19 @@
                href="https://api.bubbletranslate.app/buy?src=pricing"
                data-i18n="pricing.cta.buy">Go unlimited</a>
           </div>
+
+          <!-- Both pelamx apps in one payment; sold on pelamx.com for PLX, not through Paddle. -->
+          <div class="price-card both">
+            <h3>bubbleTranslate + deskMonk</h3>
+            <div class="price"><span class="amount">$3.50</span><span class="per" data-i18n="price.pro.per">/ month</span></div>
+            <p class="price-tag" data-i18n="price.both.tag">or <b>$35 / year</b> — Pro in both apps, paid in PLX.</p>
+            <ul class="plan-list">
+              <li data-i18n="price.both.1">✓ <b>Pro in bubbleTranslate and deskMonk</b> with one payment</li>
+              <li data-i18n="price.both.2">✓ Paid in PLX, the pelamx token on Solana</li>
+              <li data-i18n="price.both.3">✓ Needs a Solana wallet such as Phantom; does not renew by itself</li>
+            </ul>
+            <a class="btn btn-ghost plan-cta" href="https://pelamx.com/#bundle" data-i18n="price.both.cta">Get both on pelamx.com</a>
+          </div>
         </div>
 
         <!-- The two things a buyer actually needs to know before paying: what
@@ -205,7 +218,7 @@
     </div>
   </footer>
 
-  <script src="script.js?v=20261111a-extensions"></script>
+  <script src="script.js?v=20261114-both"></script>
   <script src="/consent.js?v=20261111a"></script>
 </body>
 </html>
