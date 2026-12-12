@@ -482,7 +482,7 @@
             <a class="btn btn-ghost dl-store" href="https://apps.apple.com/app/bubbletr4nslate/id6823892113" data-i18n="dl.mac.store">Mac App Store’dan indirin</a>
             <span class="dl-store-note" data-i18n="dl.mac.store.note">Orada bubbleTr4nslate adıyla yer alır, macOS 13 veya üzeri gerekir. <b>Apple’ın kısıtlamaları nedeniyle DMG’deki bazı özellikler onda yok:</b> Option’a basılı tutarak ya da çift tıklayarak seçileni çevirme ve çeviriyi sesli okuma. ⌘⇧E, ⌘⇧F ve çeviri kutusu çalışır. Oradaki Pro’yu Apple faturalar; buradan alınan Pro’dan ayrıdır.</span>
             <div class="after-download" id="mac-after" hidden>
-              <p class="after-h" data-i18n="dl.mac.after.h">İndirildi. İki adımda çalışıyor.</p>
+              <p class="after-h" data-i18n="dl.mac.after.h">İndirildi. Üç adımda çalışıyor.</p>
               <ol>
                 <li data-i18n="dl.mac.after.1">DMG’yi açın ve <b>bubbleTranslate</b>’i <b>Applications</b> klasörüne sürükleyin.</li>
                 <li data-i18n="dl.mac.after.2">Applications’tan açın. macOS bir kez, internetten indirilen bir uygulamayı açmak isteyip istemediğinizi sorar — <b>Aç</b>’a tıklayın. Uygulama Apple tarafından notarize edildiği için tek soru bu.</li>
@@ -491,8 +491,8 @@
             </div>
             <div class="install-note">
               <span data-i18n="dl.mac.run">DMG'yi açın ve uygulamayı Applications klasörüne sürükleyin.</span>
-              <span data-i18n="dl.mac.block">Apple tarafından imzalanıp notarize edildi, yani her uygulama gibi açılır. macOS bir kez, internetten indirilen bir uygulamayı açmak isteyip istemediğinizi sorar — <b>Aç</b>’a tıklayın. Gizlilik ve Güvenlik’te onaylanacak bir şey yok.</span>
-              <span data-i18n="dl.mac.ocr"><b>⌘⇧E</b> ekrandaki metni okur — ekran görüntüsü, taranmış sayfa, video karesi. İlk basışta Sistem Ayarları'nda <b>Ekran Kaydı</b> açılır, bubbleTranslate'i orada etkinleştirin; sonra uygulamadan çıkıp yeniden açın, kısayol o andan itibaren çalışır.</span>
+              <span data-i18n="dl.mac.block">Apple tarafından imzalanıp notarize edildi, yani her uygulama gibi açılır. macOS bir kez, internetten indirilen bir uygulamayı açmak isteyip istemediğinizi sorar — <b>Aç</b>’a tıklayın. Seçtiğinizi çevirmek için tek bir izin gerekir, <b>Erişilebilirlik</b>; aşağıdaki adımlar onu açar.</span>
+              <span data-i18n="dl.mac.ocr"><b>⌘⇧E</b> ekrandaki metni okur — ekran görüntüsü, taranmış sayfa, video karesi. ⌘⇧E ya da ⌘⇧F’ye ilk basışta Sistem Ayarları'nda <b>Ekran Kaydı</b> açılır, bubbleTranslate'i orada etkinleştirin; sonra uygulamadan çıkıp yeniden açın, iki kısayol da o andan itibaren çalışır.</span>
               <a class="install-more" href="#mac-install" data-i18n="dl.mac.more">Bütün adımlar, iki izin dahil →</a>
             </div>
           </div>
@@ -552,11 +552,11 @@ sudo pacman -S tesseract tesseract-data-tur</code></pre>
           <h3 data-i18n="mac.install.h3">macOS'ta kurulum — ilk çalıştırma</h3>
           <ol>
             <li data-i18n="mac.install.1">DMG'yi açın ve <b>bubbleTranslate.app</b>'i <b>Applications</b> klasörüne sürükleyin. Uygulamayı oradan çalıştırın — DMG'den veya İndirilenler'den değil.</li>
-            <li data-i18n="mac.install.2">Applications’tan açın. macOS bir kez, internetten indirilen bir uygulamayı açmak isteyip istemediğinizi sorar — <b>Aç</b>’a tıklayın. bubbleTranslate Apple tarafından imzalanıp notarize edildiği için kaldırılacak bir uyarı ya da Gizlilik ve Güvenlik’te onaylanacak bir şey yok.</li>
+            <li data-i18n="mac.install.2">Applications’tan açın. macOS bir kez, internetten indirilen bir uygulamayı açmak isteyip istemediğinizi sorar — <b>Aç</b>’a tıklayın. bubbleTranslate Apple tarafından imzalanıp notarize edildiği için kaldırılacak bir uyarı yok.</li>
             <li data-i18n="mac.install.3"><b>Erişilebilirlik</b> izni verin: <b>Sistem Ayarları › Gizlilik ve Güvenlik › Erişilebilirlik</b> ve <b>bubbleTranslate</b>’i açın. Uygulama seçtiğinizi böyle okur.</li>
             <li data-i18n="mac.install.4"><b>Çıkın ve yeniden açın.</b> Erişilebilirlik izni yalnızca temiz bir başlangıçta etkinleşir; bu yüzden bubbleTranslate'ten çıkın (menü çubuğundaki küre → Quit) ve tekrar açın. Bunu yapana kadar pencere <b>"Not watching for selections"</b> (seçimler izlenmiyor) yazar.</li>
             <li data-i18n="mac.install.5">Bitti. Herhangi bir yerde <b>Option</b>'a basılı tutup metni seçin ya da bir kelimeye çift tıklayın; baloncuk imlecinizin yanında belirir.</li>
-            <li data-i18n="mac.install.6"><b>Resimdeki metni okumak — isterseniz.</b> <b>⌘⇧E</b> ekrandan bir alanı okur: bir fotoğraf, video karesi, taranmış sayfa. İlk bastığınızda macOS <b>Sistem Ayarları › Gizlilik ve Güvenlik › Ekran Kaydı</b>'nı, bubbleTranslate listede hazır şekilde açar — anahtarı açın, sonra uygulamadan çıkıp yeniden açın. Erişilebilirlik gibi bu izin de yalnızca temiz bir başlangıçta etkinleşir; açılmadan önce kısayol hiçbir şey yapmaz.</li>
+            <li data-i18n="mac.install.6"><b>Resimdeki metni okumak — isterseniz.</b> <b>⌘⇧E</b> ekrandan bir alanı okur: bir fotoğraf, video karesi, taranmış sayfa. İlk bastığınızda (ya da tüm ekran için ⌘⇧F’ye) macOS <b>Sistem Ayarları › Gizlilik ve Güvenlik › Ekran Kaydı</b>'nı, bubbleTranslate listede hazır şekilde açar — anahtarı açın, sonra uygulamadan çıkıp yeniden açın. Erişilebilirlik gibi bu izin de yalnızca temiz bir başlangıçta etkinleşir; açılmadan önce kısayol hiçbir şey yapmaz.</li>
           </ol>
           <p class="os-install-tip" data-i18n="mac.install.tip">Yeniden açtıktan sonra hâlâ "Not watching" mı diyor, ya da 0.4.8 veya daha eski bir sürümden mi güncelliyorsunuz? bubbleTranslate’i Erişilebilirlik listesinden kaldırın (seçip − tıklayın), sonra tekrar ekleyip açın ve yeniden başlatın. 0.4.9’dan beri uygulama farklı imzalanıyor; eski bir sürümden kalan kayıt açık görünürken yenisini sessizce engelleyebilir.</p>
         </div>
@@ -588,7 +588,7 @@ sudo pacman -S tesseract tesseract-data-tur</code></pre>
           <details><summary data-i18n="faq.q3">Pro için nasıl ödeme yaparım?</summary><p data-i18n="faq.a3">Aylık veya yıllık. Ödeme, kayıtlı satıcı Paddle üzerinden alınır; kendi para biriminizde ücretlendirilirsiniz. Varsa vergiler, ödeme sırasında Paddle tarafından hesaplanır ve gösterilir. İstediğiniz zaman iptal edebilirsiniz.</p></details>
           <details><summary data-i18n="faq.q4">Hangi sistemlerde çalışır?</summary><p data-i18n="faq.a4">macOS, Windows ve Linux. Windows sürümü hiçbir şey kurmayı gerektirmeyen tek bir .exe dosyasıdır ve ARM makineler dahil Windows 10 ile 11'de çalışır. Linux'ta indirilen dosya glibc 2.28 veya üstü olan her dağıtımda çalışır — Ubuntu 20.04, Debian 10, Fedora, Arch ve sonrası; ekrandaki yazıyı okumak kurulum gerektirmez; aksanlı harfleri ve tüm alfabeleri düzgün okuması için Tesseract kurulur.</p></details>
           <details><summary data-i18n="faq.q5">İnternet bağlantısı gerekir mi?</summary><p data-i18n="faq.a5">Evet. Çeviriler çevrimiçi sağlayıcılardan gelir; biri yanıt verene kadar sırayla denenir. Yalnızca çevrilmesini istediğiniz metin, yalnızca çevirmek için gönderilir. Okuttuğunuz bir alan önce kendi makinenizde metne dönüşür; görüntünün kendisi makineden çıkmaz.</p></details>
-          <details><summary data-i18n="faq.q6">Hangi izne ihtiyacı var?</summary><p data-i18n="faq.a6">macOS'ta Erişilebilirlik — uygulama seçtiğinizi böyle görür ve bu izin ilk çalıştırdığınızda istenir. Ekrandan bir alan okumak için ikinci bir izin gerekir, Ekran Kaydı, ve o yalnızca kısayola ilk bastığınızda istenir; hiç kullanmazsanız hiç sorulmaz. Windows'ta ve çoğu X11 ile Wayland oturumunda seçim için ek bir şey gerekmez; ekranı okumak sistemin zaten sunduğunu kullanır.</p></details>
+          <details><summary data-i18n="faq.q6">Hangi izne ihtiyacı var?</summary><p data-i18n="faq.a6">macOS'ta Erişilebilirlik — uygulama seçtiğinizi böyle görür ve bu izin ilk çalıştırdığınızda istenir. Ekranı okumak (⌘⇧E ya da ⌘⇧F) için ikinci bir izin gerekir, Ekran Kaydı, ve o yalnızca bu kısayollardan birine ilk bastığınızda istenir; hiç kullanmazsanız hiç sorulmaz. Windows'ta ve çoğu X11 ile Wayland oturumunda seçim için ek bir şey gerekmez; ekranı okumak sistemin zaten sunduğunu kullanır.</p></details>
           <details><summary data-i18n="faq.q7">Seçtiğim her şeyi çevirir mi?</summary><p data-i18n="faq.a7">Hayır — yalnızca bir tuş basılıyken yaptığınız seçimleri. Varsayılan Alt'tır (Mac'te Option), çünkü seçimi tam yaptığınız gibi bırakır. Tuşu Shift, Ctrl veya Super yapabilir ya da her seçimi çevirtebilirsiniz. Kopyalama ve sıradan işaretlemeye dokunulmaz.</p></details>
           <details><summary data-i18n="faq.q8">Hata bildirmek ya da öneri yapmak istiyorum, nasıl?</summary><p data-i18n="faq.a8">Doğrudan uygulamanın içinden. bubbleTranslate penceresini açıp <b>Geri bildirim gönder</b> bölümünü kullanın: bozuk, eksik ya da sizi rahatsız eden bir şey. Mesaj kendi e-postanızdan gider — posta uygulamanız, Gmail ya da Outlook — ve uygulamayı yazan kişi okur.</p></details>
         </div>
@@ -630,7 +630,7 @@ sudo pacman -S tesseract tesseract-data-tur</code></pre>
     </div>
   </footer>
 
-  <script src="/script.js?v=20261205-allaccess"></script>
+  <script src="/script.js?v=20261212-permissions"></script>
   <script src="/consent.js?v=20261111a"></script>
 </body>
 </html>

@@ -482,7 +482,7 @@
             <a class="btn btn-ghost dl-store" href="https://apps.apple.com/app/bubbletr4nslate/id6823892113" data-i18n="dl.mac.store">Download on the Mac App Store</a>
             <span class="dl-store-note" data-i18n="dl.mac.store.note">Listed there as bubbleTr4nslate, for macOS 13 or later. <b>Because of Apple’s restrictions, some features of the DMG are not in it:</b> translating a selection by holding Option or double-clicking, and reading the translation aloud. ⌘⇧E, ⌘⇧F and the Translate box work. Its Pro is billed by Apple, apart from Pro bought here.</span>
             <div class="after-download" id="mac-after" hidden>
-              <p class="after-h" data-i18n="dl.mac.after.h">Downloaded. Two steps and it is running.</p>
+              <p class="after-h" data-i18n="dl.mac.after.h">Downloaded. Three steps and it is running.</p>
               <ol>
                 <li data-i18n="dl.mac.after.1">Open the DMG and drag <b>bubbleTranslate</b> into <b>Applications</b>.</li>
                 <li data-i18n="dl.mac.after.2">Open it from Applications. macOS asks once whether to open an app downloaded from the internet — click <b>Open</b>. The app is notarized by Apple, so that is the only question.</li>
@@ -491,8 +491,8 @@
             </div>
             <div class="install-note">
               <span data-i18n="dl.mac.run">Open the DMG and drag the app into Applications.</span>
-              <span data-i18n="dl.mac.block">Signed and notarized by Apple, so it opens like any other app. macOS asks once whether to open something downloaded from the internet — click <b>Open</b>. There is nothing to allow in Privacy &amp; Security.</span>
-              <span data-i18n="dl.mac.ocr"><b>⌘⇧E</b> reads text off the screen — a screenshot, a scanned page, a video still. The first press opens <b>Screen Recording</b> in System Settings so you can switch bubbleTranslate on; quit and reopen the app afterwards and the shortcut works from then on.</span>
+              <span data-i18n="dl.mac.block">Signed and notarized by Apple, so it opens like any other app. macOS asks once whether to open something downloaded from the internet — click <b>Open</b>. Translating what you select needs one permission, <b>Accessibility</b>, which the steps below switch on.</span>
+              <span data-i18n="dl.mac.ocr"><b>⌘⇧E</b> reads text off the screen — a screenshot, a scanned page, a video still. The first press of ⌘⇧E or ⌘⇧F opens <b>Screen Recording</b> in System Settings so you can switch bubbleTranslate on; quit and reopen the app afterwards and both shortcuts work from then on.</span>
               <a class="install-more" href="#mac-install" data-i18n="dl.mac.more">Full steps, including both permissions →</a>
             </div>
           </div>
@@ -552,11 +552,11 @@ sudo pacman -S tesseract tesseract-data-eng</code></pre>
           <h3 data-i18n="mac.install.h3">Installing on macOS — the first run</h3>
           <ol>
             <li data-i18n="mac.install.1">Open the DMG and drag <b>bubbleTranslate.app</b> into <b>Applications</b>. Install it there — not run from the DMG or Downloads.</li>
-            <li data-i18n="mac.install.2">Open it from Applications. macOS asks once whether you want to open an app downloaded from the internet — click <b>Open</b>. bubbleTranslate is signed and notarized by Apple, so there is no warning to clear and nothing to allow in Privacy &amp; Security.</li>
+            <li data-i18n="mac.install.2">Open it from Applications. macOS asks once whether you want to open an app downloaded from the internet — click <b>Open</b>. bubbleTranslate is signed and notarized by Apple, so there is no warning to clear.</li>
             <li data-i18n="mac.install.3">Grant <b>Accessibility</b>: <b>System Settings › Privacy &amp; Security › Accessibility</b>, and switch <b>bubbleTranslate</b> on. This is how it reads what you select.</li>
             <li data-i18n="mac.install.4"><b>Quit and relaunch.</b> The Accessibility permission only takes effect on a fresh start, so quit bubbleTranslate (the globe in the menu bar → Quit) and open it again. Until you do, the window says <b>"Not watching for selections."</b></li>
             <li data-i18n="mac.install.5">Done. Hold <b>Option</b> and select text anywhere, or double-click a word, and the bubble appears at your cursor.</li>
-            <li data-i18n="mac.install.6"><b>Reading text from a picture — only if you want it.</b> <b>⌘⇧E</b> reads a region of the screen: a photo, a video still, a scanned page. The first time you press it, macOS opens <b>System Settings › Privacy &amp; Security › Screen Recording</b> with bubbleTranslate already in the list — switch it on, then quit and reopen the app. Like Accessibility, this permission only takes effect on a fresh launch, and until it is on the shortcut does nothing at all.</li>
+            <li data-i18n="mac.install.6"><b>Reading text from a picture — only if you want it.</b> <b>⌘⇧E</b> reads a region of the screen: a photo, a video still, a scanned page. The first time you press it, or ⌘⇧F for the whole screen, macOS opens <b>System Settings › Privacy &amp; Security › Screen Recording</b> with bubbleTranslate already in the list — switch it on, then quit and reopen the app. Like Accessibility, this permission only takes effect on a fresh launch, and until it is on the shortcut does nothing at all.</li>
           </ol>
           <p class="os-install-tip" data-i18n="mac.install.tip">Still "Not watching" after relaunching, or updating from 0.4.8 or older? Remove bubbleTranslate from the Accessibility list (select it, click −), then add it back, switch it on, and relaunch. Since 0.4.9 the app is signed differently, and an entry left by an older build can look switched on while silently blocking the new one.</p>
         </div>
@@ -591,7 +591,7 @@ sudo pacman -S tesseract tesseract-data-eng</code></pre>
           <details><summary data-i18n="faq.q3">How do I pay for Pro?</summary><p data-i18n="faq.a3">Monthly or yearly. Billing goes through Paddle, the merchant of record, so you are charged in your own currency. Taxes, if applicable, are calculated and shown by Paddle at checkout. You can cancel anytime.</p></details>
           <details><summary data-i18n="faq.q4">Which systems does it run on?</summary><p data-i18n="faq.a4">macOS, Windows and Linux. The Windows build is one .exe that needs nothing installed and runs on Windows 10 and 11, including ARM machines. On Linux the download runs on any distribution with glibc 2.28 or newer — Ubuntu 20.04, Debian 10, Fedora, Arch and everything since; reading text off the screen works out of the box, and reads properly — accents and every alphabet — with Tesseract installed.</p></details>
           <details><summary data-i18n="faq.q5">Does it need an internet connection?</summary><p data-i18n="faq.a5">Yes. Translations come from online providers, tried in turn until one answers. Only the text you select is sent, and only to translate it.</p></details>
-          <details><summary data-i18n="faq.q6">What permission does it need?</summary><p data-i18n="faq.a6">On macOS, Accessibility — that's how the app sees what you've selected, and it is asked for the first time you run it. Reading a region of the screen needs a second one, Screen Recording, and that is only asked for the first time you press the shortcut; if you never use it you are never asked. On Windows and on most X11 and Wayland sessions, selecting needs nothing extra; reading the screen uses what the system already provides.</p></details>
+          <details><summary data-i18n="faq.q6">What permission does it need?</summary><p data-i18n="faq.a6">On macOS, Accessibility — that's how the app sees what you've selected, and it is asked for the first time you run it. Reading the screen (⌘⇧E or ⌘⇧F) needs a second one, Screen Recording, and that is only asked for the first time you press one of those shortcuts; if you never use it you are never asked. On Windows and on most X11 and Wayland sessions, selecting needs nothing extra; reading the screen uses what the system already provides.</p></details>
           <details><summary data-i18n="faq.q7">Does it translate everything I select?</summary><p data-i18n="faq.a7">No — only selections you make with a key held down. Alt by default (Option on a Mac), because it leaves the selection exactly as you made it. You can switch the key to Shift, Ctrl or Super, or set it to translate every selection. Copying and ordinary highlighting are left alone.</p></details>
           <details><summary data-i18n="faq.q8">How do I report a bug or suggest something?</summary><p data-i18n="faq.a8">From inside the app. Open the bubbleTranslate window and use <b>Send feedback</b>: something broken, something missing, or something that annoyed you. It goes out from your own mail — your mail app, Gmail or Outlook — and it is read by the person who wrote the app.</p></details>
         </div>
@@ -633,7 +633,7 @@ sudo pacman -S tesseract tesseract-data-eng</code></pre>
     </div>
   </footer>
 
-  <script src="script.js?v=20261205-allaccess"></script>
+  <script src="script.js?v=20261212-permissions"></script>
   <script src="/consent.js?v=20261111a"></script>
 </body>
 </html>
